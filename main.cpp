@@ -8,28 +8,6 @@ void digit_count() {
     (void)digits;
 }
 
-void fibonacci_sum() {
-    int f0 = 0, f1 = 1;
-    int acc = 0;
-    for (int i = 0; i < 10; ++i) {
-        acc += f0;
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)acc;
-}
-
-void center_digit() {
-    int n = 98765;
-    int digits = 0;
-    int temp = n;
-    while (temp > 0) { digits += 1; temp /= 10; }
-    for (int i = 1; i < digits / 2; ++i) n /= 10;
-    int center = n % 10;
-    (void)center;
-}
-
 void power_of_two() {
     unsigned int n = 64u;
     bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
@@ -37,15 +15,13 @@ void power_of_two() {
 }
 
 extern "C" int serene_delta();
-extern "C" void verdant_thorn();
-extern "C" void vivid_compass();
+extern "C" void radiant_haven();
+extern "C" void radiant_willow();
 
 int main() {
     digit_count();
-    fibonacci_sum();
-    center_digit();
     power_of_two();
-    verdant_thorn();
-    vivid_compass();
+    radiant_haven();
+    radiant_willow();
     return serene_delta();
 }
